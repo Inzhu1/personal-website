@@ -1,0 +1,7 @@
+ErrorDocument 404 /404.html
+# After the SSL certificate is installed, remove the # from the next three lines
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+Options -Indexes
+DirectoryIndex index.php
